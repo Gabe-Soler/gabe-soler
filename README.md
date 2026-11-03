@@ -11,9 +11,3 @@
   - [May 2026, August 2026]
 - **[QUANTT]** | *[Quantitative Analyst]*
   - [September 2025, March 2026]
-  
-### `Projects`
-- **[Forward + Reversed Gamma Scalping]**: Current QUANTT Project
-  - Research Focus: Reinforcement Learning for Realized Vol Forecasting, Deep Hedging, Agentic Algo Routing.
-- **[Long/Short Equities Portfolio]**: Dual-Layer optimization framework for market neutral investing
-  - [Report](https://drive.google.com/file/d/1JLVPQIinOqYo0L6ebi-NzfVvelwAHW-m/view)
