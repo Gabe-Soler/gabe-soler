@@ -1,4 +1,4 @@
-<h3>Gabe Soler</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:9fbf8f,50:c8d8a4,100:edc3b0&text=Gabe%20Soler&fontColor=3f5a3a&fontSize=38&fontAlignY=40" width="100%" />
 
 Mathematics & Engineering @ [Queen's University](https://www.queensu.ca)
 
@@ -14,19 +14,11 @@ Graph engineering · LLM research loops · World models · Multi-agent robotics 
 
 | Project | Description |
 |:--|:--|
-| **StraddleX** | A bounded adversarial LLM research harness for quant finance |
-| **ArcadiaOS** | A Rust OS for coordinating Mars robot crews, with the ArcadiaBench simulator |
-| **GMUX** | A cmux terminal fork for better control of AI coding agents |
+| [**StraddleX**](https://github.com/Gabe-Soler/StraddleX) | A bounded adversarial LLM research harness for quant finance |
+| [**ArcadiaOS**](https://github.com/Gabe-Soler/ArcadiaOS) | A Rust OS for coordinating Mars robot crews, with the ArcadiaBench simulator |
+| [**GMUX**](https://github.com/Gabe-Soler/GMUX) | A cmux terminal fork for better control of AI coding agents |
 
-**Experience**
-
-| Organization | Role | Dates |
-|:--|:--|--:|
-| RBC Capital Markets | Incoming Global Markets Summer Analyst | May 2027 |
-| RBC Capital Markets | AI Innovation Intern | May 2026 – Aug 2026 |
-| QUANTT | Portfolio Manager | Apr 2026 – Present |
-| QUANTT | Quantitative Analyst | Sep 2025 – Mar 2026 |
-| Queen's Global Energy Conference | Director of Finance | Apr 2026 – Present |
+<br>
 
 **Competitions**
 
@@ -40,3 +32,5 @@ Graph engineering · LLM research loops · World models · Multi-agent robotics 
 <br>
 
 [gabrielsoler.ca ↗](https://gabrielsoler.ca) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/) &nbsp;·&nbsp; [Email ↗](mailto:you@example.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:edc3b0,50:c8d8a4,100:9fbf8f" width="100%" />
