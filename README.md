@@ -5,6 +5,6 @@
   <a href="https://github.com/Gabe-Soler/StraddleX">StraddleX</a> &nbsp;·&nbsp;
   <a href="https://github.com/Gabe-Soler/ArcadiaOS">ArcadiaOS</a> &nbsp;·&nbsp;
   <a href="https://github.com/Gabe-Soler/GMUX">GMUX</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/">LinkedIn ↗</a> &nbsp;·&nbsp;
-  <a href="mailto:you@example.com">Email ↗</a>
+<a href="https://www.linkedin.com/in/gabriel-soler-gs/">LinkedIn ↗</a> &nbsp;·&nbsp;
+  <a href="mailto:gabe.soler@queensu.ca">Email ↗</a>
 </p>
